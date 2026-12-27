@@ -245,4 +245,4 @@ rm -rf data
 
 ## License
 
-This project is licensed under the MIT License (add a `LICENSE` file when publishing on GitHub).
+This project is licensed under the MIT License.
