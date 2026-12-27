@@ -1,0 +1,44 @@
+# FastAPI: High-performance async Python web framework with automatic OpenAPI/Swagger UI (/docs).
+fastapi>=0.115.0,<1.0.0
+
+# Uvicorn: Production-grade ASGI server used to run FastAPI apps asynchronously on macOS/Linux.
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# Pydantic Settings: Loads and strictly validates .env configuration using Python type annotations.
+pydantic-settings>=2.6.0,<3.0.0
+
+# LangChain Core: Shared base interfaces (Document, Messages, Embeddings) across the LangChain stack.
+langchain-core>=1.0.0,<2.0.0
+
+# LangChain Google GenAI (>=4.6.0 uses the unified google-genai SDK with proper gemini-embedding-2 batching
+# and native Gemini JSON Schema structured outputs).
+langchain-google-genai>=4.6.0,<5.0.0
+
+# LangGraph: Stateful, cyclic graph orchestration engine for Corrective RAG and agentic workflows.
+langgraph>=1.0.0,<2.0.0
+
+# LangGraph SQLite Checkpointer + aiosqlite: Persists multi-turn conversation state asynchronously to SQLite.
+langgraph-checkpoint-sqlite>=3.2.0,<4.0.0
+aiosqlite>=0.20.0,<1.0.0
+
+# LangChain Text Splitters: Structure-aware Markdown header splitting + recursive character chunking.
+langchain-text-splitters>=1.0.0,<2.0.0
+
+# LangChain Chroma & ChromaDB: Persistent local vector database using HNSW cosine indexing.
+langchain-chroma>=1.1.0,<2.0.0
+chromadb>=1.5.0,<2.0.0
+
+# Rank-BM25: Pure-Python/NumPy implementation of Okapi BM25 for sparse lexical keyword search.
+rank-bm25>=0.2.2,<1.0.0
+
+# PyPDF: Pure-Python PDF text extractor supporting in-memory byte streams (no OS binaries needed on macOS).
+pypdf>=5.1.0,<6.0.0
+
+# Python-Multipart: Required by FastAPI to parse multipart/form-data file uploads.
+python-multipart>=0.0.17,<1.0.0
+
+# SlowAPI: Lightweight per-IP rate limiting middleware to protect Gemini API quota from abuse.
+slowapi>=0.1.9,<1.0.0
+
+# HTTPX: Modern async/sync HTTP client used by eval_rag.py to call and benchmark our running API.
+httpx>=0.27.0,<1.0.0

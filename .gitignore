@@ -1,0 +1,16 @@
+commands.txt
+# Secrets
+.env
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime persisted databases (ChromaDB + LangGraph SQLite checkpoints)
+data/
+
+# macOS system metadata
+.DS_Store
