@@ -67,6 +67,7 @@ hybrid-crag-engine/
 ├── eval_rag.py            # Automated LLM-as-a-Judge evaluation suite
 ├── requirements.txt       # Python dependencies
 ├── .env.example           # Environment configuration template
+├── LICENSE                # MIT License
 └── .gitignore
 ```
 
@@ -84,8 +85,8 @@ hybrid-crag-engine/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/hybrid-crag-engine.git
-cd hybrid-crag-engine
+git clone https://github.com/yashjain1008/Hybrid-CRAG-engine.git
+cd Hybrid-CRAG-engine
 ```
 
 ### 2. Create a virtual environment & install dependencies
